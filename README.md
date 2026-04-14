@@ -78,3 +78,8 @@ mini_katalog/
 | Özel tema (AppTheme) | ✅ |
 | Row, Column, Container, Card, Padding, Expanded | ✅ |
 | Profesyonel UI tasarımı | ✅ |
+
+Görseller:
+![Ana Sayfa](assets/secreenshot1_anasayfa.png)
+![Ürün Detayı](assets/secreenshot2_ürünDetayı.png)
+![Sepet](assets/secreenshot3_sepet.png)
