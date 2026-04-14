@@ -80,6 +80,6 @@ mini_katalog/
 | Profesyonel UI tasarımı | ✅ |
 
 Görseller:
-![Ana Sayfa](assets/secreenshot1_anasayfa.png)
-![Ürün Detayı](assets/secreenshot2_ürünDetayı.png)
-![Sepet](assets/secreenshot3_sepet.png)
+![Ana Sayfa](assets/images/secreenshot1_anasayfa.png)
+![Ürün Detayı](assets/images/secreenshot2_ürünDetayı.png)
+![Sepet](assets/images/secreenshot3_sepet.png)
